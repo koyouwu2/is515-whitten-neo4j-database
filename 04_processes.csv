@@ -1,0 +1,15 @@
+﻿process_id:ID(Process),catalog_label,aat_identifier,notes
+P001,Ceramic--Glazed,300195111,Approximate AAT mapping to pottery glazing; catalog label describes glazed ceramic.
+P002,Ceramic--Unglazed,,"Unglazed ceramic describes a condition, not a manufacturing process; AAT ID left blank."
+P003,Cutting,300053069,Getty AAT mapping to cutting technique.
+P004,Firing,300053887,Getty AAT mapping to firing technique.
+P005,Handbuilding,300251415,Broader AAT mapping to pottery forming techniques; handbuilding not specifically identified.
+P006,Painted,300054216,Approximate mapping to painting; exact technique depends on artifact context.
+P007,Painting,300387227,AAT mapping to pottery painting; verify applicability to each artifact.
+P008,Paper Mache,,Papier mache is represented as a material in AAT; process mapping not confirmed.
+P009,Piercing,300231153,Getty AAT mapping to piercing technique.
+P010,Plaiting,300053638,Mapped to braiding; plaiting is an alternative term.
+P011,Ropemaking,300379984,Getty AAT mapping to ropemaking.
+P012,Rubbing,,Rubbing technique is ambiguous; AAT ID left blank.
+P013,Weaving--Basket,300053590,Broader mapping to basketmaking; exact weaving technique not specified.
+P014,Wrapping,300234992,Getty AAT mapping to wrapping technique.

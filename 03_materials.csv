@@ -1,0 +1,10 @@
+﻿material_id:ID(Material),catalog_label,aat_identifier,notes
+M001,Ceramic,300235507,
+M002,Ceramic--Stoneware,300010672,
+M003,Paper,300014109,
+M004,Paper--Mache,300014245,
+M005,Pigment,300013109,
+M006,Pigment--Paint,300015029,
+M007,Plant,300124117,
+M008,Plant--Grass,300011872,
+M009,Textile,300231565,
