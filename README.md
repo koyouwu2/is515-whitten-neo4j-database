@@ -4,6 +4,12 @@
 **Collection:** Whitten Collection of Amazonian Ecuador Cultural Artifacts  
 **Museum:** Spurlock Museum of World Cultures
 
+## Group members
+
+- Emily Barham
+- Wenqi Shan
+- Koyou Wu
+
 ## Project overview
 
 This course project models a selected portion of the Whitten Collection as a **Neo4j graph database**. We selected **30 artifacts** from the museum's online catalog: 10 ceramic vessels and effigies, 10 baskets and related plant-based objects, and 10 masks. The graph is designed to make connections among artifacts visible through their **recorded makers, materials, and manufacturing processes**.
