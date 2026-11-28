@@ -1,6 +1,6 @@
 # IS 515 — Whitten Collection Neo4j Database
 
-**University of Illinois Urbana-Champaign · IS 515 · Group 3**  
+**University of Illinois Urbana-Champaign · Fall 2026 · IS 515 · Group 3**  
 **Collection:** Whitten Collection of Amazonian Ecuador Cultural Artifacts  
 **Museum:** Spurlock Museum of World Cultures
 
