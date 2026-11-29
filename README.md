@@ -25,7 +25,7 @@ The project builds on our original collection profile and updated conceptual mod
 | `Artifact` | `artifact_id` | Museum objects, identified by accession number |
 | `Artist` | `artist_id` | Named artists or makers recorded in the catalog |
 | `Material` | `material_id` | Cataloged materials, with optional Getty AAT references |
-| `Process` | `process_id` | Recorded manufacturing processes and techniques |
+| `ManufacturingProcess` | `process_id` | Recorded manufacturing processes and techniques |
 
 **Relationship directions:**
 
