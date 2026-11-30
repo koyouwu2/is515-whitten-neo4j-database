@@ -18,7 +18,7 @@ RETURN a.artifact_id,
        a.source_url,
        a.material_source_labels,
        a.process_source_labels,
-       m.maker_source_label;
+       a.maker_source_label;
 
 QUERY 3
 
@@ -38,7 +38,7 @@ RETURN a1.title,
        a1.classification,
        a2.title,
        a2.classification,
-       M.catalog_label;
+       m.catalog_label;
 
 QUERY 5 
 
