@@ -18,7 +18,7 @@ RETURN a.artifact_id,
        a.source_url,
        a.material_source_labels,
        a.process_source_labels,
-       a.maker_source_label;
+       m.maker_source_label;
 
 QUERY 3
 
