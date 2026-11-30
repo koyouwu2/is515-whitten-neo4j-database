@@ -1,4 +1,5 @@
 // QUERY 1
+
 MATCH (a:Artifact)
 OPTIONAL MATCH (ar:Artist)-[:CREATES]->(a)
 OPTIONAL MATCH (m:Material)<-[:MADE_OF]-(a)
