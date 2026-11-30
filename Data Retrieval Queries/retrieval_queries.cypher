@@ -1,11 +1,11 @@
-QUERY 1
+// QUERY 1
 MATCH (a:Artifact)
 OPTIONAL MATCH (ar:Artist)-[:CREATES]->(a)
 OPTIONAL MATCH (m:Material)<-[:MADE_OF]-(a)
 OPTIONAL MATCH (mp:ManufacturingProcess)<-[:UNDERGOES]-(a)
 RETURN a, ar, m, mp;
 
-QUERY 2
+// QUERY 2
 
 MATCH (a:Artifact)
 RETURN a.artifact_id,
@@ -20,7 +20,7 @@ RETURN a.artifact_id,
        a.process_source_labels,
        a.maker_source_label;
 
-QUERY 3
+// QUERY 3
 
 MATCH (x:Artist)-[r1:CREATES]->(y:Artifact)
 RETURN x, r1, y;
@@ -40,7 +40,7 @@ RETURN a1.title,
        a2.classification,
        m.catalog_label;
 
-QUERY 5 
+// QUERY 5 
 
 MATCH (x:Artist)-[r1:CREATES]->(y:Artifact)
 RETURN type(r1), COUNT(r1) AS ActualCount, 8 AS ExpectedCount;
